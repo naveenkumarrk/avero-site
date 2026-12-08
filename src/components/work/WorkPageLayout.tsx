@@ -55,8 +55,8 @@ export default function WorkPageLayout() {
           {/* States plainly that these are concept pieces — a prospect who asks
               "which of these shipped?" gets the same answer the page gives. */}
           <p className="mt-7 text-ink-70 text-[16px] md:text-[18px] leading-relaxed max-w-[62ch]">
-            Four products taken end to end, plus a wall of daily practice — SaaS dashboards,
-            mobile marketplaces, industrial sites and fintech. Self-initiated concept work,
+            Three products taken end to end, plus a wall of daily practice — SaaS dashboards,
+            analytics, industrial sites and fintech. Self-initiated concept work,
             designed as full problems rather than single shots. Client work is covered on request.
           </p>
 
@@ -84,7 +84,7 @@ export default function WorkPageLayout() {
             id={study.slug}
             className={`${SECTION} max-w-[1280px] mx-auto scroll-mt-24 border-t border-ink-12 py-14 md:py-20`}
           >
-            <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
               {/* Copy column — order flips so the eye alternates down the page. */}
               <div className={`lg:col-span-5 ${i % 2 === 1 ? "lg:order-2" : ""}`}>
                 <Eyebrow>{study.category}</Eyebrow>

@@ -44,7 +44,7 @@ export function WorkTransition() {
           </Link>
         </div>
 
-        <ul className="mt-12 grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <ul className="mt-12 grid grid-cols-1 gap-4 sm:grid-cols-3">
           {CASE_STUDIES.map((study) => (
             <li key={study.slug}>
               <Link href={`/work#${study.slug}`} className="group block">
@@ -59,7 +59,7 @@ export function WorkTransition() {
                       width={0}
                       height={0}
                       className="h-full w-full object-cover object-top"
-                      sizes="(max-width: 1024px) 45vw, 22vw"
+                      sizes="(max-width: 640px) 100vw, 33vw"
                       loading="lazy"
                     />
                   </div>
